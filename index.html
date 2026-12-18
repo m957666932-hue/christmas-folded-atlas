@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#102b26">
+  <meta name="description" content="A Christmas pop-up atlas in five hand-crafted paper scenes.">
+  <title>Christmas Folded Atlas</title>
+  <link rel="preload" as="image" href="./assets/cover-foil.png">
+  <link rel="preload" as="image" href="./assets/reading-desk.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23132e28'/%3E%3Cpath d='m24 5 2.3 10.2L33 18l-6.7 2.8L24 31l-2.3-10.2L15 18l6.7-2.8zM6 29q9-4 17 1v9Q15 34 6 36zm36 0q-9-4-17 1v9q8-5 17-3z' fill='%23ead29a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./src/style.css">
+  <link rel="stylesheet" href="./src/gift-drawer.css">
+  <link rel="stylesheet" href="./src/dedication.css">
+  <link rel="stylesheet" href="./src/performance.css">
+  <link rel="stylesheet" href="./src/interactive-note.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true" focusable="false">
+    <symbol id="crest" viewBox="0 0 64 54">
+      <g stroke="currentColor" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8 30c7-2 15-1 23 4v12c-8-5-15-6-24-4zm48 0c-7-2-15-1-23 4v12c8-5 15-6 24-4z"/>
+        <path d="m6 34-2 11c10-2 18-1 26 4h4c8-5 16-6 26-4l-2-11M12 34c6-.4 11 1.1 15 3m-15 1c6-.2 10 1.2 15 3m25-7c-6-.4-11 1.1-15 3m15 1c-6-.2-10 1.2-15 3M18 26l-4-5m2 2-5-1m6 3-.5-5m29 6 4-5m-2 2 5-1m-6 3 .5-5"/>
+      </g>
+      <path fill="currentColor" d="m32 2 1.8 10.4 7.8 2.8-7.8 2.2L32 28l-2-10.6-7.7-2.2 7.7-2.8zM19 8l.8 3.3L23 12l-3.2.8L19 16l-.8-3.2L15 12l3.2-.7zm25 0 .7 2.3 2.4.7-2.4.7L44 14l-.7-2.3L41 11l2.3-.7z"/>
+    </symbol>
+    <symbol id="sound-off" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zm13 .5 5 5m0-5-5 5"/></symbol>
+    <symbol id="sound-on" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zm13-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
+    <symbol id="view" viewBox="0 0 24 24"><path d="M7.5 6.5a7.3 7.3 0 1 1-2.2 6M4 4v5h5"/><circle cx="12" cy="12" r="2.4"/></symbol>
+    <symbol id="spark" viewBox="0 0 24 24"><path d="m12 2 1.7 7.9L21 12l-7.3 2.1L12 22l-1.7-7.9L3 12l7.3-2.1z"/></symbol>
+    <symbol id="drag" viewBox="0 0 24 24"><path d="M7 12.5V7a1.5 1.5 0 0 1 3 0v5-8a1.5 1.5 0 0 1 3 0v8-6a1.5 1.5 0 0 1 3 0v7-4a1.5 1.5 0 0 1 3 0v5.5c0 2.5-1.2 4.2-3.2 6.5H9.4c-1.3-2.4-3.9-5.2-5.2-7.4a1.4 1.4 0 0 1 2.2-1.7l2 2"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="present-icon" viewBox="0 0 24 24"><path d="M3 9h18v4H3zm2 4v8h14v-8M12 9v12M12 9C7 9 5 7.7 5.8 5.3 6.8 2.6 10.4 4.5 12 9Zm0 0c5 0 7-1.3 6.2-3.7-1-2.7-4.6-.8-6.2 3.7Z"/></symbol>
+    <symbol id="camera-icon" viewBox="0 0 24 24"><path d="M3 6.8h4l1.7-3h6.6l1.7 3h4a1.5 1.5 0 0 1 1.5 1.5v10A1.5 1.5 0 0 1 21 20H3a1.5 1.5 0 0 1-1.5-1.7v-10A1.5 1.5 0 0 1 3 6.8Z"/><circle cx="12" cy="13" r="4.1"/><path d="M18.5 9.5h.4"/></symbol>
+    <symbol id="close-icon" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="door-icon" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10a7 7 0 0 1 14 0v11M8 21V10a4 4 0 0 1 8 0v11m-3-6h.5"/></symbol>
+    <symbol id="sprig" viewBox="0 0 94 18">
+      <path fill="none" stroke="currentColor" stroke-width=".8" d="M0 9H87M54 9Q63 9 76 2M65 9Q74 9 81 15"/>
+      <path fill="currentColor" d="M91 5l1 3 2 1-2 1-1 3-1-3-3-1 3-1zM52 9Q43 9 40 3Q48 4 52 9M59 9Q55 14 47 14Q52 10 59 9M66 7Q65 3 58 1Q60 5 66 7M71 10Q68 15 61 17Q64 12 71 10M70 5Q76 1 83 2Q78 5 70 5"/>
+      <circle cx="35" cy="9" r="1.6" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <main id="atlas">
+    <div class="landscape" aria-hidden="true"><div class="daybreak"></div></div>
+    <canvas id="world" tabindex="0" aria-label="Interactive Christmas pop-up book. Drag a page or use the arrow keys to turn. Drag the table to rotate the book."></canvas>
+
+    <div id="explore-marker" aria-hidden="true"></div>
+    <p id="explore-tip" lang="zh-CN" aria-live="polite"></p>
+    <button type="button" id="explore-hint" lang="zh-CN"><svg class="icon" aria-hidden="true"><use href="#spark"/></svg><span></span></button>
+    <button type="button" id="wide-view" lang="zh-CN" hidden><svg class="icon" aria-hidden="true"><use href="#view"/></svg>回看全景</button>
+    <header class="masthead">
+      <div class="book-tools" lang="zh-CN">
+        <button id="explore-book" type="button" aria-pressed="false" title="走进书里"><svg class="icon" aria-hidden="true"><use href="#spark"/></svg><span>走进书里</span></button>
+        <button id="replay-intro" class="wordmark" type="button" title="回到封面"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg><span>回到封面</span></button>
+        <button id="personalize" type="button" aria-haspopup="dialog" aria-controls="writer" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l5.2-1.1L21 7a3 3 0 0 0-4-4L4.1 15.8zM14.8 5.3l4 4m-14.5 6.6 3.8 3.8"/></svg><span class="edit-cover">编辑信封与书信</span><span class="edit-page">编辑礼物</span></button>
+      </div>
+      <div class="toolbar">
+        <button class="tool" id="read-letter" type="button" aria-label="读圣诞来信" title="读圣诞来信"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1.5"/><path d="m3 6 9 7 9-7M3 18l6-7m12 7-6-7"/></svg></button>
+        <button class="tool" id="gift-collection" type="button" aria-label="View keepsakes" title="View keepsakes" aria-haspopup="dialog" aria-controls="keepsake-drawer" hidden><svg class="icon" aria-hidden="true"><use href="#present-icon"/></svg><span>Keepsakes</span><small id="gift-counter" aria-hidden="true"></small></button>
+        <button class="tool" id="sound" type="button" aria-label="Turn sound on" title="Turn sound on" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#sound-off"/></svg><span>Sound off</span></button>
+        <i class="separator" aria-hidden="true"></i>
+        <button class="tool" id="reset" type="button" aria-label="Reset view" title="Reset view"><svg class="icon" aria-hidden="true"><use href="#view"/></svg><span>Reset view</span></button>
+      </div>
+    </header>
+
+    <section class="chapter" aria-label="Current chapter">
+      <p class="kicker"><svg aria-hidden="true"><use href="#sprig"/></svg><span id="chapter-number">Chapter I</span><svg aria-hidden="true"><use href="#sprig"/></svg></p>
+      <h1 id="chapter-title">Christmas <em>Eve</em></h1>
+      <p class="passage"><span id="passage"></span> <button type="button" id="story-gift" lang="zh-CN"></button></p>
+    </section>
+
+    <footer class="reading-bar">
+      <div class="scene-actions" role="group" aria-label="Chapter actions">
+        <button id="activate" class="action" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#spark"/></svg><span>Light the windows</span></button>
+        <button id="door" class="action" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#door-icon"/></svg><span>Open the door</span></button>
+        <button id="open-present" class="action" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#present-icon"/></svg><span>Open a present</span></button>
+        <button id="photo-gifts" class="action" type="button" aria-haspopup="dialog" aria-controls="photo-drawer" aria-label="Photo gifts"><svg class="icon" aria-hidden="true"><use href="#camera-icon"/></svg><span>Add a photo</span></button>
+      </div>
+      <div class="gesture">
+        <button id="scene-play" type="button"><svg class="icon" aria-hidden="true"><use href="#spark"/></svg><span></span></button>
+        <span class="gesture-desktop">Drag the page to turn</span>
+      </div>
+      <nav class="navigator" aria-label="Chapter navigation">
+        <output class="sr-only" id="leaf-number" for="scrub" aria-live="off"><b>01</b><span> / 05</span></output>
+        <button class="arrow prev" id="prev" type="button" title="Previous chapter" aria-label="Previous chapter" disabled><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+        <div class="rail">
+          <div class="rail-line" aria-hidden="true"></div>
+          <div class="stops" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="north-star" aria-hidden="true"></div>
+          <input type="range" id="scrub" min="0" max="4" value="0" step="0.001" aria-label="Turn the pages" aria-valuetext="Chapter 1 of 5, Christmas Eve">
+        </div>
+        <button class="arrow" id="next" type="button" title="Next chapter" aria-label="Next chapter"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+      </nav>
+    </footer>
+    <button type="button" id="mail" lang="zh-CN" aria-label="揭开火漆，拆开礼物">
+      <span class="parcel-card">
+        <span class="airmail"></span>
+        <span class="postage" aria-hidden="true"><svg viewBox="0 0 104 52">
+          <g fill="none" stroke="currentColor" stroke-width="1.25">
+            <circle cx="77" cy="26" r="24"/><circle cx="77" cy="26" r="20.5"/><path d="M56 19h42M56 32h42M2 19q7-8 16-3t17 0 19 0M1 26q7-8 16-3t17 0 19 0M0 33q7-8 16-3t17 0 19 0"/>
+          </g><g text-anchor="middle" fill="currentColor" font-family="Georgia,serif"><text x="77" y="29" font-size="9" font-weight="bold">DEC 25</text><text x="77" y="15" font-size="7">★</text><text x="77" y="40" font-size="6">NOËL</text></g>
+        </svg></span>
+        <span class="postmark">NORTH POLE &nbsp; / &nbsp; AIR MAIL</span>
+        <span class="address"><span class="prefix">For</span> <strong id="recipient"></strong></span>
+        <span class="sender"></span>
+        <span class="wax"></span>
+      </span>
+    </button>
+    <button id="open-book" type="button" aria-label="Open the book">
+      <svg aria-hidden="true"><use href="#sprig"/></svg>
+      <span lang="zh-CN">拆开这份圣诞礼物</span>
+      <svg aria-hidden="true"><use href="#sprig"/></svg>
+    </button>
+    <button id="skip-intro" type="button">Skip intro <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+    <dialog id="writer" class="stationery" lang="zh-CN" aria-labelledby="write-title">
+      <form id="gift-form">
+        <button class="paper-close" type="button" aria-label="关闭编辑">×</button>
+        <div class="letterhead">CHRISTMAS POST &nbsp; ✦ &nbsp; 25 DEC</div>
+        <div class="writer-heading">
+          <h2 id="write-title">编辑信封与书信</h2>
+          <input type="file" id="load-gift" accept=".html,text/html" hidden>
+          <button id="import-gift" type="button">导入已有礼物</button>
+        </div>
+        <div class="writing-desk">
+          <section class="envelope-fields" aria-label="信封">
+            <div id="mail-preview" aria-hidden="true"></div>
+            <div class="name-pair">
+              <label>信封抬头<input id="send-prefix" maxlength="4" placeholder="可留空"></label>
+              <label>收件人<input id="send-to" maxlength="16" placeholder="你平时怎么叫 TA？" required></label>
+            </div>
+            <label>寄件人和信末落款<input id="send-from" maxlength="16" placeholder="你的名字或昵称" required></label>
+            <label>信封寄语<input id="send-envelope" maxlength="28" placeholder="留空时显示寄件人"></label>
+          </section>
+          <section class="letter-fields" aria-label="信件和礼物">
+            <label>信的称呼<input id="send-greeting" maxlength="32" placeholder="致收件人"></label>
+            <label>最后一页的信<textarea id="send-letter" maxlength="2000" rows="5" required placeholder="我一直想谢谢你，那天……"></textarea></label>
+            <label>双人车票上的约定（可留空）<textarea id="send-promise" rows="2" maxlength="44" placeholder="留空时不附车票"></textarea></label>
+            <div class="memory-row">
+              <input type="file" id="send-photo" accept="image/jpeg,image/webp,image/png" hidden>
+              <button id="pick-memory" type="button" aria-label="选择或更换照片"><span>＋ 照片</span><img hidden alt="已选照片"></button>
+              <label>红礼盒里的照片和留言<textarea id="send-caption" rows="2" maxlength="96" placeholder="点左侧更换照片，在这里写留言"></textarea></label>
+              <button id="drop-memory" type="button" hidden aria-label="移除照片">×</button>
+            </div>
+          </section>
+        </div>
+        <p id="delivery-info">预览只在当前页面生效。可编辑版留给自己，赠送版发给对方。文件只带上本次填写的内容和所选照片。</p>
+        <div class="writer-footer">
+          <div class="write-actions">
+            <button type="submit" value="preview">应用修改</button>
+            <button type="submit" value="draft">下载可编辑版</button>
+            <button type="submit" class="ink-button" value="save">下载赠送版</button>
+          </div>
+          <div role="status" id="delivery-status"></div>
+        </div>
+        <button type="button" id="original" hidden>返回原绘本</button>
+      </form>
+    </dialog>
+    <dialog id="correspondence" lang="zh-CN" class="stationery" aria-labelledby="greeting">
+      <button class="paper-close" type="button" aria-label="收起信纸">×</button>
+      <div class="letterhead">CHRISTMAS POST &nbsp; ✦ &nbsp; 25 DEC</div>
+      <h2 id="greeting"></h2>
+      <figure id="enclosed"><img alt="礼盒里的回忆" hidden><figcaption></figcaption></figure>
+      <div id="letter-copy"></div>
+      <div id="signed"></div>
+      <section id="ticket">
+        <div class="ticket-route">NORTH POLE EXPRESS <b>✦</b> 双人车票</div>
+        <p id="ticket-plan"></p>
+        <div class="ticket-names"></div>
+        <button type="button" id="save-ticket" class="ticket-stub" aria-label="保存双人车票图片"><span>ADMIT</span><strong>02</strong><span>保存 ↓</span></button>
+      </section>
+      <p id="ticket-status" role="status"></p>
+      <div class="letter-actions">
+        <button id="see-memory" type="button"></button>
+        <button id="keep-letter" type="button" class="ink-button">收好这封信</button>
+      </div>
+      <div class="letter-links">
+        <button id="edit-letter" type="button" hidden>编辑书信</button>
+        <button id="letter-cover" type="button">回到封面</button>
+      </div>
+    </dialog>
+    <div class="opening" role="status"><svg aria-hidden="true"><use href="#crest"/></svg><span>Opening the atlas…</span></div>
+    <div class="sr-only" id="announcement" aria-live="polite" aria-atomic="true"></div>
+    <div id="gift-notice" hidden>
+      <button id="gift-receipt" type="button" aria-haspopup="dialog" aria-controls="keepsake-drawer" hidden>
+        <img alt="" width="56" height="56">
+        <span class="receipt-type"><small>Added to keepsakes</small><strong></strong></span>
+      </button>
+      <button id="receipt-photo" type="button" aria-haspopup="dialog" aria-controls="photo-drawer">
+        <svg class="icon" aria-hidden="true"><use href="#camera-icon"/></svg><span>Add photo</span>
+      </button>
+    </div>
+    <div class="sr-only" id="gift-announcement" role="status" aria-atomic="true"></div>
+    <dialog id="keepsake-drawer" aria-labelledby="keepsake-heading" aria-describedby="keepsake-tally">
+      <header>
+        <h2 id="keepsake-heading">Your keepsakes</h2>
+        <button id="keepsake-close" type="button" aria-label="Close keepsakes" autofocus><svg class="icon" aria-hidden="true"><use href="#close-icon"/></svg></button>
+      </header>
+      <div class="album-meta"><p id="keepsake-tally"></p>
+        <button id="album-photos" type="button" aria-haspopup="dialog" aria-controls="photo-drawer"><svg class="icon" aria-hidden="true"><use href="#camera-icon"/></svg>Photo gifts</button>
+      </div>
+      <p id="keepsake-empty">Open a wrapped present in the book to find your first keepsake.</p>
+      <ul id="keepsake-list" aria-label="Collected keepsakes"></ul>
+    </dialog>
+    <dialog id="photo-drawer" aria-labelledby="photo-title" aria-describedby="photo-note">
+      <header>
+        <h2 id="photo-title">Photo gifts</h2>
+        <button id="photo-close" aria-label="Close photo gifts" type="button" autofocus><svg class="icon" aria-hidden="true"><use href="#close-icon"/></svg></button>
+      </header>
+      <label for="photo-parcel">Choose a present</label>
+      <select id="photo-parcel"></select>
+      <input type="file" accept="image/jpeg,image/png,image/webp" id="photo-file" hidden>
+      <button type="button" id="photo-print">
+        <span id="photo-prompt"><svg class="icon" aria-hidden="true"><use href="#camera-icon"/></svg>Choose a photo<small>JPG, PNG or WebP</small></span>
+        <img id="photo-preview" alt="Photo inside this present" hidden>
+      </button>
+      <p id="photo-status" role="status"></p>
+      <div id="photo-actions" hidden>
+        <button type="button" id="photo-change">Replace</button>
+        <button type="button" id="photo-remove">Remove</button>
+        <button type="button" id="photo-open"><svg class="icon" aria-hidden="true"><use href="#present-icon"/></svg>Open present</button>
+      </div>
+      <p id="photo-note">Photos stay in this browser. Your illustrated keepsakes are saved separately.</p>
+    </dialog>
+  </main>
+  <script type="module">
+    if (location.protocol === 'file:') {
+      location.replace('./Christmas-Folded-Atlas.html'+location.search);
+    } else {
+      import('./src/main.js').catch(error => {
+        console.error(error);
+        document.querySelector('.opening span').textContent = '加载失败，请刷新页面或双击打开 Christmas-Folded-Atlas.html。';
+      });
+    }
+  </script>
+</body>
+</html>

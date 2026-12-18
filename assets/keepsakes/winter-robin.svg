@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" viewBox="0 0 216 216">
+<title>Winter Robin</title>
+<defs><linearGradient id="gilt" x2="0.84" y2="1"><stop offset="0" stop-color="#f2d497"/><stop offset="0.3333333333333333" stop-color="#c79c51"/><stop offset="0.6666666666666666" stop-color="#9a6c38"/><stop offset="1" stop-color="#dabb76"/></linearGradient><linearGradient id="honey" x2="0.84" y2="1"><stop offset="0" stop-color="#dfaa62"/><stop offset="0.5" stop-color="#ad6b38"/><stop offset="1" stop-color="#815031"/></linearGradient><linearGradient id="pine" x2="0.84" y2="1"><stop offset="0" stop-color="#778971"/><stop offset="0.5" stop-color="#435e50"/><stop offset="1" stop-color="#293d38"/></linearGradient><linearGradient id="wine" x2="0.84" y2="1"><stop offset="0" stop-color="#d17d58"/><stop offset="0.5" stop-color="#ab4d3c"/><stop offset="1" stop-color="#7f382e"/></linearGradient><linearGradient id="pearl" x2="0.84" y2="1"><stop offset="0" stop-color="#fff2cb"/><stop offset="0.5" stop-color="#e6d6ac"/><stop offset="1" stop-color="#bcaa88"/></linearGradient><linearGradient id="slate" x2="0.84" y2="1"><stop offset="0" stop-color="#a8b4a7"/><stop offset="0.5" stop-color="#7c9694"/><stop offset="1" stop-color="#526c70"/></linearGradient><linearGradient id="night" x2="0.84" y2="1"><stop offset="0" stop-color="#687d77"/><stop offset="0.5" stop-color="#405b59"/><stop offset="1" stop-color="#263d3d"/></linearGradient><filter id="rag" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="3" stitchTiles="stitch" seed="37" result="pulp"/><feColorMatrix in="pulp" type="matrix" values=".27 .38 .1 0 .14 .27 .38 .1 0 .14 .27 .38 .1 0 .14 0 0 0 0 .67" result="tooth"/><feBlend in="SourceGraphic" in2="tooth" mode="soft-light" result="dry"/><feComposite in="dry" in2="SourceGraphic" operator="in"/></filter><path id="spark" d="M0-5 1.2-1.2 5 0 1.2 1.2 0 5-1.2 1.2-5 0-1.2-1.2Z" fill="#f4d996"/></defs>
+<g filter="url(#rag)" stroke-linecap="round" stroke-linejoin="round">
+<g id="base"><!-- Lacquered oval music box with brass stringing and ash veneer. -->
+<path d="M38 161Q43 151 101 150Q151 148 171 161L167 182Q144 198 85 194Q46 192 39 179Z" fill="url(#honey)" stroke="#77573d" stroke-width="1.8"/>
+<ellipse cx="105" cy="160" rx="67" ry="14" fill="#baa477" stroke="#e3c58f" stroke-width="2"/>
+<path d="M41 167Q98 189 168 166M40 178Q99 202 166 178" fill="none" stroke="#e6bf7c" stroke-width="2"/>
+<path d="M49 173q12 8 22 6m57 2q16 0 29-6" fill="none" stroke="#815533"/>
+<path d="M81 177q9-2 18 3h13q9-4 17-3l-3 7q-11 5-21 4q-15 0-22-5Z" fill="url(#gilt)" stroke="#7d5c3e"/><path d="M98 182q6-6 13 0" fill="none" stroke="#92713c"/>
+<path d="m50 164 109-13M74 158l-20-10M143 154l18-12" fill="none" stroke="#68573d" stroke-width="3"/>
+<g stroke="#726039" stroke-width="2.4" fill="none"><path d="m98 129 1 22-6 8m6-8 7 5m8-28 2 20-5 8m5-8 8 3"/></g>
+<path d="M149 66q12-2 24 3l-23 6" fill="#795c37" stroke="#624836"/>
+<path d="M127 39Q149 40 153 60Q158 76 147 92C144 126 118 148 90 140Q71 136 68 122L41 117 20 104 61 100 44 90 74 91Q84 73 99 63Q102 42 127 39Z" fill="url(#honey)" stroke="#705941" stroke-width="1.5"/>
+<path d="M109 62q12-18 31-9 12 5 12 16c4 12-6 29-17 42q-14 17-34 12L85 96q7-14 24-34Z" fill="url(#wine)"/>
+<path d="M145 96q-8 33-34 43-18 8-34-5-4-4-6-13 13 8 25 2 25 10 49-27Z" fill="url(#pearl)"/>
+<path d="M130 57q8-5 13 1-5-2-12 3" fill="#593f32"/><circle cx="137" cy="61" r="3.9" fill="#302d25"/><circle cx="138" cy="59.8" r="1.2" fill="#f8eecf"/>
+<g stroke="#e7ab77" fill="none" stroke-width="1.1"><path d="m118 80 2 4 4-2m6-3 3 4 3-3m-13 10 3 4 4-3m-14 12 3 2 3-3m13-20 4 2 3-4"/></g></g>
+<g id="inlay"><!-- A separate cut wing; fine coverts follow the direction of the feather. -->
+<path d="M107 76q10 1 7 15-9 26-35 34l-30 1 8-8-30-2 32-10q18-16 30-25 10-7 18-5Z" fill="#7b7152" stroke="#685940" stroke-width="1.5"/>
+<path d="M107 78q9 1 6 9-6 17-21 23l-25 8q7-11 24-30 9-11 16-10Z" fill="#ac996c"/>
+<g fill="none" stroke-width="1.4"><path d="M106 87q-11 15-34 28m25-12-34 16m24-10-36 10m25-5-31 5" stroke="#d6c097"/><path d="m102 83 2 3 5-2m-17 7 2 3 5-2m-13 8 4 2 3-3" stroke="#816b4b"/></g>
+<g transform="translate(147 150)"><path d="m-6 4q-9-11-20-9l5 5-4 1 6 3-2 2q7 3 15-2m6-3q-2-14 6-21l2 6 3-2-1 7 4-1q-4 9-14 11" fill="url(#pine)" stroke="#435b48"/><g fill="#ac4c39" stroke="#6d4231"><circle r="3.6"/><circle cx="6" cy="1" r="3"/><circle cx="3" cy="5" r="3.5"/></g></g></g>
+</g>
+</svg>

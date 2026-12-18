@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#071619">
+  <title>寄给你的第一个冬天 · Christmas Folded Atlas</title>
+  <link rel="icon" href="./assets/vector/north-seal.svg">
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100svh;display:grid;place-items:center;color:#fff3dd;background:#071619;
+      font:17px/1.8 Georgia,"Songti SC","SimSun",serif}
+    body:before{content:"";position:fixed;inset:0;z-index:-1;
+      background:linear-gradient(110deg,#03181ae0,#07182575),url('./assets/blue-hour.png') center/cover}
+    main{display:flex;gap:clamp(36px,8vw,148px);align-items:center;padding:4svh 4vw}
+    section{max-width:32em}
+    header{color:#d7b780;font:bold 12px/1.7 Georgia,serif;letter-spacing:.24em}
+    h1{font-weight:normal;font-size:clamp(40px,min(5vw,8svh),82px);line-height:1.35;letter-spacing:.075em;margin:.45em 0 .27em;text-shadow:0 4px 22px #0007}
+    p{color:#e0d3bc;margin:0 0 2em;letter-spacing:.05em}
+    nav{display:flex;gap:15px;flex-wrap:wrap}
+    a{color:#e1bd84;text-decoration:none}
+    nav a{display:inline-block;color:#ffe7b8;padding:.54em 1.2em;border:1px solid #dfbd84af;
+      background:#18352ec9;letter-spacing:.07em;box-shadow:0 3px 14px #0003}
+    nav a:first-child{background:#821e24;box-shadow:inset 0 0 0 3px #821e24,inset 0 0 0 4px #c8a05c8c}
+    a:hover,a:focus-visible{filter:brightness(1.24)}
+    footer{display:flex;flex-wrap:wrap;align-items:center;gap:15px;margin-top:20px;font-size:14px;letter-spacing:.055em}
+    footer span{color:#d7b780;font-size:10px}
+    footer a{padding:4px 0}
+    footer a:last-child{color:#d5c9b3}
+    .preview{display:block;width:min(40vw,50svh,480px);aspect-ratio:9/16;background:#030c10;
+      outline:1px solid #b28e54;outline-offset:5px;box-shadow:0 10px 55px #0009}
+    .preview img{display:block;width:100%;height:100%;object-fit:cover}
+    @media(max-width:780px) and (orientation:portrait),(max-aspect-ratio:4/5){
+      main{flex-direction:column;gap:22px;padding:calc(env(safe-area-inset-top) + 16px) 3vw calc(env(safe-area-inset-bottom) + 8px)}
+      section{text-align:center;display:contents}
+      header{font-size:10px;letter-spacing:.2em}
+      h1{font-size:min(8vw,37px);margin:-12px 0 0;letter-spacing:.045em}
+      h1 br{display:none}
+      p{display:none}
+      nav,footer{order:1;justify-content:center;gap:10px}
+      nav a{padding:.52em .9em;font-size:15px}
+      footer{margin-top:-14px;font-size:13px}
+      .preview{width:min(91vw,max(175px,calc((100svh - 234px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * 9 / 16)))}
+    }
+    @media(max-height:540px) and (orientation:landscape){
+      main{padding:10px 3vw;gap:5vw}
+      h1{font-size:clamp(26px,8svh,42px)}
+      p{font-size:14px;margin-bottom:1em}
+      nav a{font-size:14px;padding:.42em .78em}
+      footer{margin-top:10px;font-size:13px}
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section>
+      <header>✦ &nbsp; CHRISTMAS FOLDED ATLAS</header>
+      <h1>寄给你的<br>第一个冬天</h1>
+      <p>点一下小火车，跟它一起去小满的圣诞小镇。</p>
+      <nav aria-label="圣诞绘本">
+        <a href="./previews/Christmas-for-Xiaoman.html?explore=1">走进书里</a>
+        <a href="./previews/Christmas-for-Xiaoman.html">自己翻阅</a>
+      </nav>
+      <footer><a href="./Christmas-Folded-Atlas.html">做一本送给 TA</a></footer>
+    </section>
+    <a class="preview" href="./previews/Christmas-for-Xiaoman.html?explore=1" aria-label="走进立体书">
+      <img src="./film/Train.jpg" alt="驶过雪夜木屋的圣诞列车">
+    </a>
+  </main>
+</body>
+</html>

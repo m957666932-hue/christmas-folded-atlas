@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" viewBox="0 0 216 216">
+<title>Toy Soldier</title>
+<defs><linearGradient id="gilt" x2="0.84" y2="1"><stop offset="0" stop-color="#f2d497"/><stop offset="0.3333333333333333" stop-color="#c79c51"/><stop offset="0.6666666666666666" stop-color="#9a6c38"/><stop offset="1" stop-color="#dabb76"/></linearGradient><linearGradient id="honey" x2="0.84" y2="1"><stop offset="0" stop-color="#dfaa62"/><stop offset="0.5" stop-color="#ad6b38"/><stop offset="1" stop-color="#815031"/></linearGradient><linearGradient id="pine" x2="0.84" y2="1"><stop offset="0" stop-color="#778971"/><stop offset="0.5" stop-color="#435e50"/><stop offset="1" stop-color="#293d38"/></linearGradient><linearGradient id="wine" x2="0.84" y2="1"><stop offset="0" stop-color="#d17d58"/><stop offset="0.5" stop-color="#ab4d3c"/><stop offset="1" stop-color="#7f382e"/></linearGradient><linearGradient id="pearl" x2="0.84" y2="1"><stop offset="0" stop-color="#fff2cb"/><stop offset="0.5" stop-color="#e6d6ac"/><stop offset="1" stop-color="#bcaa88"/></linearGradient><linearGradient id="slate" x2="0.84" y2="1"><stop offset="0" stop-color="#a8b4a7"/><stop offset="0.5" stop-color="#7c9694"/><stop offset="1" stop-color="#526c70"/></linearGradient><linearGradient id="night" x2="0.84" y2="1"><stop offset="0" stop-color="#687d77"/><stop offset="0.5" stop-color="#405b59"/><stop offset="1" stop-color="#263d3d"/></linearGradient><filter id="rag" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="3" stitchTiles="stitch" seed="37" result="pulp"/><feColorMatrix in="pulp" type="matrix" values=".27 .38 .1 0 .14 .27 .38 .1 0 .14 .27 .38 .1 0 .14 0 0 0 0 .67" result="tooth"/><feBlend in="SourceGraphic" in2="tooth" mode="soft-light" result="dry"/><feComposite in="dry" in2="SourceGraphic" operator="in"/></filter><path id="spark" d="M0-5 1.2-1.2 5 0 1.2 1.2 0 5-1.2 1.2-5 0-1.2-1.2Z" fill="#f4d996"/></defs>
+<g filter="url(#rag)" stroke-linecap="round" stroke-linejoin="round">
+<g id="base"><!-- A turned wooden nutcracker in a scarlet guardsman's coat. -->
+<path d="M62 184q39-11 82-1l7 7-5 7q-36 11-80-1l-7-6Z" fill="url(#honey)" stroke="#75553e" stroke-width="2"/>
+<path d="M82 141h23l-2 28-5 16-15-1 3-20Zm27-1 22-2 1 25-1 22-18 2-1-24Z" fill="url(#pearl)" stroke="#84765e" stroke-width="1.7"/>
+<path d="m85 161 18 1-2 23q-9 5-27 0-4-5 9-10Zm28 0 18-1 2 15q12 4 11 10-17 5-32 0Z" fill="url(#night)" stroke="#454c42" stroke-width="1.8"/><path d="m87 163 13 1m15-1 13-1m-50 23q9 2 17 0m21 1q10 1 21-1" fill="none" stroke="#c2aa79" stroke-width="1.7"/>
+<path d="M78 86q28-10 53-2 7 3 7 12l-5 44q-26 13-56 0Z" fill="url(#wine)" stroke="#834534" stroke-width="2"/>
+<path d="M77 89q-13-2-14 11l1 27 11 4 5-29Zm58-1q12-1 15 11l4 25-13 4-7-26Z" fill="url(#wine)" stroke="#804f3f" stroke-width="1.7"/><path d="m64 123 12 1-1 9-11 1Zm77-1 13-3 1 10-11 3Z" fill="url(#night)"/>
+<ellipse cx="70" cy="136" rx="6.4" ry="8.1" fill="#d2a477" stroke="#916f50"/><ellipse cx="150" cy="134" rx="6.4" ry="8.2" fill="#d8ae80" stroke="#916f50"/>
+<path d="M73 58q-10 1-6 13l6 2q-5 12 4 16l9-4 39-2q10 8 16-1-3-4-1-8 9-7 2-16Z" fill="url(#pearl)" stroke="#ae9e7c"/>
+<path d="M81 47q19-13 45 0l5 13-4 17q-6 14-24 14-24-2-24-21Z" fill="#dcb389" stroke="#926950" stroke-width="1.6"/>
+<g fill="#926e53"><path d="M85 61q6-4 12 0l-1 2-11 1Zm23 0q8-5 14-2v3l-12 2Z"/></g><g fill="#41443b"><circle cx="93" cy="66" r="2.1"/><circle cx="116" cy="66" r="2.1"/></g>
+<path d="m103 65-2 10 6-1" fill="#be8c67" stroke="#9d765d"/><path d="M101 78q-6-4-14-1l-4 6q8 1 17-2l4-2 5 2q7 3 16 0l-6-5q-7-2-15 2Z" fill="#66523e"/>
+<path d="M72 20q31-11 64-1l-5 31-3 7q-23 8-49-1l-4-7Z" fill="url(#night)" stroke="#484c3f" stroke-width="2"/><path d="M75 23q27-10 58-2m-55 25q27 9 53 0" fill="none" stroke="#d2b780" stroke-width="2.5"/><path d="M77 51q26 7 54-1l4 4q-31 12-57 2Z" fill="#76603f"/>
+<path d="M143 142l15-62 3-4 1 7-14 59Z" fill="#b8b3a0" stroke="#847e68"/><path d="m144 141 5-1-2 13-4 2Z" fill="#b49355"/></g>
+<g id="inlay"><path d="M92 88q11 5 23 0l5 37q-17 7-33-1Z" fill="url(#pine)" stroke="#a88c5e" stroke-width="1.5"/>
+<g fill="none" stroke="#e4c584" stroke-width="2.1"><path d="M91 98q12 9 25-1m-26 10q13 8 26-1m-27 10q15 8 29-2"/></g>
+<g fill="#e5ca91" stroke="#a58250"><circle cx="91" cy="98" r="2"/><circle cx="116" cy="97" r="2"/><circle cx="90" cy="107" r="2"/><circle cx="117" cy="106" r="2"/><circle cx="89" cy="116" r="2"/><circle cx="118" cy="115" r="2"/></g>
+<path d="M77 127q28 7 57-2v7q-30 9-56 1Z" fill="#67553d"/><rect x="98" y="128" width="12" height="8" rx="1" fill="url(#gilt)" stroke="#886d42"/>
+<path d="M64 95q4-10 16-7l3 4-3 9q-6-5-16-2Zm67-7q11-6 18 4l2 6q-11-4-18 2Z" fill="url(#gilt)" stroke="#95764b" stroke-width="1.3"/>
+<path d="m102 25 3 6 6 2-5 4 .5 6-5-3-5 3 1-6-5-4 6-2Z" fill="#e8c982" stroke="#8d7045"/></g>
+</g>
+</svg>

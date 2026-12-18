@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240" height="240" viewBox="0 0 240 240">
+  <title>North Pole post, a gilt stag impressed in sealing wax</title>
+  <defs>
+    <path id="wax" d="M114 9C127 8 134 12 149 12C164 12 168 19 181 25C199 33 212 49 215 64C219 78 226 80 229 96C232 114 226 118 230 135C235 155 224 161 219 173C215 185 202 195 192 200C184 204 179 214 170 216C152 220 146 230 133 229C122 228 115 224 102 227C87 230 80 222 69 220C41 214 38 198 28 186C21 177 12 171 11 159C10 150 13 143 9 133C4 118 10 110 9 99C9 83 19 75 24 62C27 53 36 44 42 38C52 26 63 29 75 19C87 10 99 13 114 9Z"/>
+    <path id="lip" d="M111 15C128 12 132 17 149 17C164 17 175 28 186 33C211 46 205 61 218 85C231 107 220 119 225 136C229 152 218 161 214 171C203 192 194 188 176 206C171 211 161 207 145 219C132 228 120 217 102 221C89 224 81 214 69 214C55 213 43 199 33 184C24 170 15 169 17 149C18 132 7 132 14 109C17 101 11 94 19 83C27 72 31 53 47 40C56 32 66 33 79 22C88 15 96 18 111 15Z"/>
+    <radialGradient id="melt" cx=".29" cy=".15" r=".86">
+      <stop stop-color="#ff8365"/><stop offset=".21" stop-color="#ce302b"/><stop offset=".53" stop-color="#a50e19"/><stop offset=".86" stop-color="#6b0912"/><stop offset="1" stop-color="#32040f"/>
+    </radialGradient>
+    <linearGradient id="edge" x1=".22" y1="0" x2=".79" y2="1">
+      <stop stop-color="#ffad83"/><stop offset=".1" stop-color="#f64c3b"/><stop offset=".44" stop-color="#af0e11"/><stop offset=".72" stop-color="#650310"/><stop offset="1" stop-color="#350913"/>
+    </linearGradient>
+    <linearGradient id="dent" x1=".23" y1="0" x2=".76" y2="1">
+      <stop stop-color="#42030d"/><stop offset=".15" stop-color="#690412"/><stop offset=".5" stop-color="#9b1118"/><stop offset=".88" stop-color="#ea4830"/><stop offset="1" stop-color="#fc9766"/>
+    </linearGradient>
+    <radialGradient id="stamp" cx=".55" cy=".6" r=".66">
+      <stop stop-color="#a50a13"/><stop offset=".57" stop-color="#b61920"/><stop offset=".75" stop-color="#891019"/><stop offset=".84" stop-color="#61030f"/><stop offset="1" stop-color="#39040f"/>
+    </radialGradient>
+    <radialGradient id="rim">
+      <stop offset=".79" stop-color="#50000b"/><stop offset=".86" stop-color="#76030e"/><stop offset=".9" stop-color="#c32124"/><stop offset=".962" stop-color="#bd121c"/><stop offset="1" stop-color="#8b0711"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1=".13" x2=".73" y1="0" y2="1">
+      <stop stop-color="#d18637"/><stop offset=".18" stop-color="#ffefaf"/><stop offset=".37" stop-color="#eabb66"/><stop offset=".49" stop-color="#fff2ae"/><stop offset=".66" stop-color="#dea34a"/><stop offset=".84" stop-color="#ffe8a1"/><stop offset="1" stop-color="#a15e24"/>
+    </linearGradient>
+    <filter id="soft" x="-25%" width="150%" y="-25%" height="150%"><feGaussianBlur stdDeviation="1.22"/></filter>
+    <filter id="paper" color-interpolation-filters="sRGB">
+      <feTurbulence baseFrequency=".71" numOctaves="3" seed="4" type="fractalNoise" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <path id="glint" d="M0-10Q1.6-1.4 8 0Q1.6 1.4 0 10Q-1.6 1.4-8 0Q-1.6-1.4 0-10Z"/>
+    <g id="deer" fill-rule="evenodd">
+      <!-- Tines are tapered and joined to the brow, cut from a single die. -->
+      <path d="M115 102C117 90 101 89 94 80Q83 67 87 58C88 65 91 73 99 77Q95 66 99 60Q100 76 109 81Q116 85 120 94L119 103ZM121 99C122 85 131 80 141 75Q147 71 146 59Q150 63 148 71Q156 66 156 57Q161 66 151 74Q162 73 167 67Q164 77 145 79L137 83Q152 83 161 80Q154 88 134 87Q127 92 127 103Z"/>
+      <path d="M124 96Q123 87 116 78Q105 63 114 50Q110 62 119 73Q118 58 133 52Q122 64 125 78Q134 70 135 61Q138 73 126 83L129 93Z"/>
+      <!-- Lifted muzzle, ruff and shoulder -->
+      <path d="M115 96Q124 94 131 99Q141 91 155 93Q149 106 136 107C143 117 143 129 159 143L149 140Q149 147 161 157L150 153Q151 160 158 166Q141 163 129 176L118 184L119 172L109 178L111 162L104 166Q108 156 108 150L101 154C103 146 111 133 108 126Q99 129 91 124L74 118Q67 116 68 108L72 101L88 103Q95 104 101 99Q107 95 115 96Z
+        M94 110Q101 108 111 102Q108 114 94 110Z
+        M106 111Q111 110 114 107Q112 112 106 111Z
+        M75 104L71 109Q77 110 81 105Z
+        M73 113Q78 118 91 117Q76 114 73 113Z
+        M133 104Q138 97 149 96Q142 103 133 104Z
+        M98 121Q115 126 124 112Q121 124 113 126L115 132L110 124Q103 125 98 121Z
+        M128 112C130 127 136 131 146 137Q136 127 128 112Z
+        M119 128Q126 137 113 155Q120 137 119 128Z
+        M131 134Q132 149 120 166Q125 149 131 134Z
+        M135 155L139 144L146 153L141 150Z"/>
+      <use xlink:href="#glint" transform="translate(69 88) scale(.8)"/>
+      <use xlink:href="#glint" transform="translate(167 115)"/>
+      <use xlink:href="#glint" transform="translate(81 143) scale(.97)"/>
+      <use xlink:href="#glint" transform="translate(94 166) scale(.48)"/>
+      <circle cx="97" cy="90" r="1.9"/><circle cx="89" cy="132" r="1.5"/><circle cx="60" cy="124" r="1.6"/>
+      <circle cx="157" cy="127" r="1.7"/><circle cx="171" cy="141" r="1.6"/><circle cx="174" cy="96" r="1.7"/>
+    </g>
+  </defs>
+  <use xlink:href="#wax" transform="translate(.6 5)" fill="#3b0611"/>
+  <use xlink:href="#wax" transform="translate(0 2.5)" fill="#6a0b0e"/>
+  <use xlink:href="#wax" fill="url(#melt)" stroke="url(#edge)" stroke-width="2"/>
+  <use xlink:href="#lip" fill="url(#rim)" stroke="url(#edge)" stroke-width="3.5" opacity=".82" filter="url(#soft)"/>
+  <!-- Reflections around the uneven pool -->
+  <g fill="none" stroke-linecap="round" filter="url(#soft)">
+    <path stroke="#ffab89" stroke-width="4.8" d="M18 110Q13 92 23 82M35 56Q43 37 60 36M78 24Q90 16 103 18M137 16L150 18"/>
+    <path stroke="#71040f" stroke-width="7" d="M22 133Q32 156 27 164M186 41Q200 45 206 66M38 186Q58 203 75 204"/>
+    <path stroke="#f14130" stroke-width="4" d="M27 168Q34 177 34 181M47 197Q60 209 76 209M90 214Q97 218 104 216M115 216Q132 224 145 216M192 185Q210 174 214 160M220 144Q224 136 218 127"/>
+    <path stroke="#ff8060" stroke-width="2.4" d="M110 15L123 14M15 121Q14 130 19 136M195 182Q200 180 205 173M121 217L133 218M184 37L192 43"/>
+  </g>
+  <g transform="rotate(-4 120 118)">
+    <circle cx="120" cy="118" r="96" fill="url(#edge)" stroke="url(#dent)" stroke-width="2.5"/>
+    <circle cx="120" cy="118" r="91.5" fill="#ad1019" stroke="url(#melt)" stroke-width="4"/>
+    <circle cx="120" cy="118" r="88" fill="none" stroke="url(#dent)" stroke-width="3"/>
+    <circle cx="120" cy="118" r="83.6" fill="none" stroke="#62050b" stroke-width="2.5" stroke-dasharray=".2 5.69" stroke-linecap="round"/>
+    <circle cx="119.6" cy="117" r="83.6" fill="none" stroke="url(#leaf)" stroke-width="1.8" stroke-dasharray=".2 5.69" stroke-linecap="round"/>
+    <circle cx="120" cy="118" r="79" fill="url(#stamp)" stroke="url(#dent)" stroke-width="3.2"/>
+    <circle cx="120" cy="118" r="77.6" fill="none" stroke="url(#leaf)" stroke-width="1.6" opacity=".86"/>
+    <circle cx="120" cy="118" r="74.4" fill="none" stroke="url(#dent)" stroke-width="1.4" opacity=".9"/>
+    <use xlink:href="#deer" fill="#420814" stroke="#420814" stroke-width="2.6" filter="url(#soft)" transform="translate(1 2)"/>
+    <use xlink:href="#deer" fill="#793709" stroke="#721d10" stroke-width="1.5" transform="translate(.6 1.4)"/>
+    <use xlink:href="#deer" fill="#ffeabd" stroke="#ffeabd" stroke-width=".55" transform="translate(-.5 -.8)"/>
+    <use xlink:href="#deer" fill="url(#leaf)"/>
+  </g>
+  <use xlink:href="#wax" opacity=".15" filter="url(#paper)" style="mix-blend-mode:overlay"/>
+</svg>

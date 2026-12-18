@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" viewBox="0 0 216 216">
+<title>Gingerbread Cottage</title>
+<defs><linearGradient id="gilt" x2="0.84" y2="1"><stop offset="0" stop-color="#f2d497"/><stop offset="0.3333333333333333" stop-color="#c79c51"/><stop offset="0.6666666666666666" stop-color="#9a6c38"/><stop offset="1" stop-color="#dabb76"/></linearGradient><linearGradient id="honey" x2="0.84" y2="1"><stop offset="0" stop-color="#dfaa62"/><stop offset="0.5" stop-color="#ad6b38"/><stop offset="1" stop-color="#815031"/></linearGradient><linearGradient id="pine" x2="0.84" y2="1"><stop offset="0" stop-color="#778971"/><stop offset="0.5" stop-color="#435e50"/><stop offset="1" stop-color="#293d38"/></linearGradient><linearGradient id="wine" x2="0.84" y2="1"><stop offset="0" stop-color="#d17d58"/><stop offset="0.5" stop-color="#ab4d3c"/><stop offset="1" stop-color="#7f382e"/></linearGradient><linearGradient id="pearl" x2="0.84" y2="1"><stop offset="0" stop-color="#fff2cb"/><stop offset="0.5" stop-color="#e6d6ac"/><stop offset="1" stop-color="#bcaa88"/></linearGradient><linearGradient id="slate" x2="0.84" y2="1"><stop offset="0" stop-color="#a8b4a7"/><stop offset="0.5" stop-color="#7c9694"/><stop offset="1" stop-color="#526c70"/></linearGradient><linearGradient id="night" x2="0.84" y2="1"><stop offset="0" stop-color="#687d77"/><stop offset="0.5" stop-color="#405b59"/><stop offset="1" stop-color="#263d3d"/></linearGradient><filter id="rag" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="3" stitchTiles="stitch" seed="37" result="pulp"/><feColorMatrix in="pulp" type="matrix" values=".27 .38 .1 0 .14 .27 .38 .1 0 .14 .27 .38 .1 0 .14 0 0 0 0 .67" result="tooth"/><feBlend in="SourceGraphic" in2="tooth" mode="soft-light" result="dry"/><feComposite in="dry" in2="SourceGraphic" operator="in"/></filter><path id="spark" d="M0-5 1.2-1.2 5 0 1.2 1.2 0 5-1.2 1.2-5 0-1.2-1.2Z" fill="#f4d996"/></defs>
+<g filter="url(#rag)" stroke-linecap="round" stroke-linejoin="round">
+<g id="base"><path d="M28 173q-4-2-4-7l3-5 99-14 60 17q7 5 0 10l-70 19Z" fill="#a76d39" stroke="#775436" stroke-width="2"/>
+<path d="m29 163 92-17 68 16-72 24Z" fill="url(#pearl)" stroke="#c19055"/>
+<path d="m41 108 64-62 59 35 9 78-60 19-69-16Z" fill="url(#honey)" stroke="#805333" stroke-width="2"/>
+<path d="m114 111 52-17 7 65-59 19Z" fill="#b47842"/><path d="M114 112v63" stroke="#f3d9a7" stroke-width="4"/>
+<path d="m137 58-2-31 17-5 11 5 2 37Z" fill="#a9673d" stroke="#76543b" stroke-width="2"/><path d="m132 27 5-6 15-4 15 5-2 6-13-3-15 6Z" fill="#f1dfb7"/>
+<path d="m141 38 17-4m-15 11 12-2" stroke="#ddac79" stroke-width="2"/>
+<path d="M28 105 83 38q5-7 11-5l67 28 29 34-75 22-34-58-47 55Z" fill="url(#wine)" stroke="#764734" stroke-width="2"/>
+<path d="m88 36 71 27 26 29-69 17Z" fill="#985b3b"/><g fill="none" stroke="#deb882" stroke-width="2"><path d="m102 46 66 29m-57-14 63 22m-57-7 61 13"/><path d="m118 49 17 43m3-35 19 41"/></g>
+<path d="m55 161 1-26q2-11 13-11 12 0 13 11l1 32Z" fill="#794a2f" stroke="#f7ddb4" stroke-width="3"/><g stroke="#bd8551"><path d="m62 131 1 30m6-32 1 34m6-31 1 29"/></g><circle cx="77" cy="148" r="2.4" fill="#f3ce7e"/>
+<path d="m89 126 13 2v18l-13-3Zm40-8 13-4 1 19-13 4Zm21-5 12-4 2 18-13 4Z" fill="#f2ba63" stroke="#f2deaf" stroke-width="2.8"/>
+<path d="m96 128 0 16m-6-9 12 2m33-21 1 18m-7-7 13-4m14-12 1 17m-6-6 11-3" stroke="#9d633c" stroke-width="1.8"/>
+<path d="M43 153q4 0 5 5l6 1m33 5 23 4m10-1 45-14" fill="none" stroke="#f1dfba" stroke-width="3"/>
+<g fill="#d9a65f"><circle cx="47" cy="123" r="1.2"/><circle cx="86" cy="151" r="1.4"/><circle cx="104" cy="155" r="1.7"/><circle cx="124" cy="145" r="1.4"/><circle cx="157" cy="138" r="1.5"/></g></g>
+<g id="inlay"><path d="M25 105 82 34q6-8 12-5l68 28 9 9-77-28 24 65 69-16 5 7q2 5-3 6l-9 2q-1 8-5 8t-6-5l-13 3q-2 11-6 10t-5-7l-19 5q-2 9-7 8t-6-8L86 48l-42 53q-3 12-7 13t-4-7l-6 4Z" fill="url(#pearl)" stroke="#ceaf81" stroke-width="1.4"/>
+<path d="M29 103 85 35q3-4 7-3l59 21m-33 57 66-17" fill="none" stroke="#fff0d3" stroke-width="2.8"/>
+<circle cx="81" cy="92" r="13" fill="#b85440" stroke="#f8e8c7" stroke-width="3"/><g fill="#f5ddb5"><path d="M81 92q-3-9 0-12 5 0 7 3-6 2-7 9Zm0 0q8-3 12 0-1 6-5 8 1-6-7-8Zm0 0q3 8-2 12-5-1-7-6 6 1 9-6Zm0 0q-9 3-12-2 1-6 7-8-1 6 5 10Z"/></g>
+<g fill="#667e59" stroke="#486248" stroke-width="1.2"><path d="m146 150 12-15-5 0 9-12 10 14-5-1 9 14-6-1 6 7-20 5-10-4Z"/></g><path d="m154 147 7-8 4 4m-8-5 5-8 3 6" fill="none" stroke="#eadbc1" stroke-width="2.5"/></g>
+</g>
+</svg>
