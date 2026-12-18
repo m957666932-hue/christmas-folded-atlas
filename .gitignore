@@ -1,0 +1,36 @@
+# Local gift drafts, tickets, photos and recordings
+圣诞礼物_*.html
+北极特快-圣诞双人车票*.png
+Christmas-for-*.html
+/private/
+/photos/
+/exports/
+/previews/*
+!/previews/Christmas-for-Xiaoman.html
+/desktop-demo/
+/douyin-five/
+*.mp4
+*.aac
+*.webm
+*.mov
+*.zip
+
+# Local settings and dependencies
+.env
+.env.*
+*.local
+*.pem
+*.key
+node_modules/
+.cache/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Test output
+playwright-report/
+test-results/
